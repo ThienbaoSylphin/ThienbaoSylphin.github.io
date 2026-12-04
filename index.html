@@ -817,7 +817,7 @@
 <body>
 
     <audio id="bg-music" loop>
-        <source src="media/snaptik.vn_7683483108112534804.mp3" type="audio/mp3">
+        <source src="media/Music.mp3" type="audio/mp3">
     </audio>
 
     <!-- SIDEBAR NAVIGATION -->
@@ -1405,6 +1405,7 @@
         /* Music */
         let musicStarted = false;
         const bgMusic = document.getElementById('bg-music');
+        if (bgMusic) bgMusic.volume = 0.35;
         const musicBtn = document.getElementById('musicBtn');
 
         function syncMusicUI(playing) {
